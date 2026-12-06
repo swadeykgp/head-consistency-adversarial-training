@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets and model weights
+OSCD/
+SYSU-CD/
+crop_rotation/
+data/
+datasets/
+*.pth
+*.pt
+*.pth.tar
+*.ckpt
+*.onnx
+
+# Experiment outputs
+runs/
+outputs/
+checkpoints/
+prediction_masks/
+qualitative_examples/
+results_runtime/
+wandb/
+
+# Local/Colab artifacts
+/content/
+.DS_Store
+Thumbs.db
+*.log
